@@ -1,0 +1,27 @@
+# Segredos e configuração local
+.env
+secrets.h
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Base de dados local
+*.db
+*.sqlite3
+
+# Vídeo (só o link fica no README)
+*.mp4
+
+# Android: artefactos de build
+android/app/release/
+*.apk
+*.aab
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

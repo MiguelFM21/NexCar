@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".auth.ui.dashboard.DashboardActivity">
+
+    <!-- Botão Logout -->
+    <Button
+        android:id="@+id/btnLogoutClient"
+        android:text="Logout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/titleAccount"
+        android:text="@string/account_title"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Campo “Nome do Carro” -->
+    <EditText
+        android:id="@+id/edtCarName"
+        android:hint="@string/car_name_hint"
+        android:inputType="text"
+        android:importantForAutofill="no"
+        android:minHeight="48dp"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Botão “Adicionar Carro” -->
+    <Button
+        android:id="@+id/btnAddCar"
+        android:text="@string/add_car_button"
+        android:minHeight="48dp"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Subtítulo “Meus Carros” -->
+    <TextView
+        android:text="@string/my_cars"
+        android:textSize="18sp"
+        android:layout_marginTop="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Lista de carros -->
+    <ListView
+        android:id="@+id/listCars"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp"
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- Empty view -->
+    <TextView
+        android:id="@+id/emptyView"
+        android:text="@string/empty_list"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

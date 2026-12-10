@@ -1,0 +1,13 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-JWT-Extended
+Flask-Cors
+paho-mqtt
+marshmallow
+marshmallow-sqlalchemy
+requests
+numpy
+Flask-SocketIO
+PyJWT
+python-dotenv

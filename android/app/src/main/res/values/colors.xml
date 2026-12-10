@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores personalizadas NexCar -->
+    <color name="primaryBlue">#009CFF</color>
+    <color name="backgroundLight">#E7EAF0</color>
+
+    <!-- Textos -->
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+
+    <!-- Tons de roxo (removendo se não necessários) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+
+    <!-- Tons de teal (removendo se não necessários) -->
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Neutros -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Extras -->
+    <color name="colorSurface">#FFFFFFFF</color>
+    <color name="colorOnSurface">#FF000000</color>
+    <color name="gray_light">#F7F7F7</color>
+    <color name="blue_500">#2196F3</color>
+    <color name="red_500">#F44336</color>
+    <color name="colorAccent">#6200EE</color>
+    <color name="row_even">#FFFFFF</color>
+    <color name="row_odd">#F5F5F5</color>
+    <!-- Azul para o Dashboard -->
+    <color name="azul_dashboard">#2196F3</color>
+    <!-- Vermelho para o Remover -->
+    <color name="vermelho_remover">#F44336</color>
+
+</resources>

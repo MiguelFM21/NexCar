@@ -1,0 +1,88 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">NEXCAR</string>
+    <string name="logout">Logout</string>
+
+    <!-- Welcome -->
+    <string name="welcome_subtitle">Faça login ou registe-se para aceder à sua dashboard.</string>
+
+    <!-- Login -->
+    <string name="login_title">Entrar</string>
+    <string name="username_hint">Utilizador</string>
+    <string name="password_hint">Palavra-passe</string>
+    <string name="login_button">Entrar</string>
+
+    <!-- Register -->
+    <string name="register_title">Registar</string>
+    <string name="register_button">Criar Conta</string>
+
+    <!-- Cliente Dashboard (Minha Conta) -->
+    <string name="account_title">Os Meus Carros</string>
+    <string name="car_name_hint">Nome do Carro</string>
+    <string name="add_car_button">Adicionar Carro</string>
+    <string name="my_cars">Meus Carros</string>
+    <string name="empty_list">Nenhum carro registado ainda.</string>
+
+    <!-- Dashboard individual do carro -->
+    <string name="dashboard_title">Dashboard: %1$s</string>
+    <string name="temp_card_title">🌡️ Temperatura (°C)</string>
+    <string name="humidity_card_title">💧 Humidade (%)</string>
+    <string name="dist_card_title">📏 Distância (cm)</string>
+    <string name="error_invalid_car_id">ID de carro inválido</string>
+    <string name="error_loading_data">Erro ao carregar dados</string>
+
+    <!-- Períodos -->
+    <string name="hoje">Hoje</string>
+    <string name="dias_7">7 dias</string>
+    <string name="dias_30">30 dias</string>
+    <string name="personalizado">Personalizado</string>
+    <string name="custom_from">De: %1$s</string>
+    <string name="custom_to">Até: %1$s</string>
+
+    <!-- Eventos -->
+    <string name="event_fire">🔥 Fogo</string>
+    <string name="event_collision">🚨 Colisão</string>
+    <string name="event_rain">🌧️ Chuva</string>
+    <string name="event_move">🏃 Movimento</string>
+    <string name="event_total">Total: %1$d</string>
+    <string name="event_last">Último: %1$s</string>
+
+    <!-- MarkerView (se algum dia usares) -->
+    <string name="point_title">%1$s → %2$.2f</string>
+    <string name="marker_avg">Média: %1$.2f</string>
+    <string name="marker_min">Mínimo: %1$.2f</string>
+    <string name="marker_max">Máximo: %1$.2f</string>
+    <string name="marker_cnt">Registos: %1$d</string>
+
+    <!-- Admin -->
+    <string name="admin_title">Admin – Carros de Clientes</string>
+    <string name="search_client_hint">Pesquisar cliente…</string>
+    <string name="car_list_title">Lista de carros</string>
+    <string name="column_id">ID</string>
+    <string name="column_owner">Proprietário</string>
+    <string name="column_name">Nome</string>
+    <string name="column_created_at">Data
+                                     Criação</string>
+    <string name="btn_dashboard">Dashboard</string>
+    <string name="btn_remove">Remover</string>
+
+    <string name="period_today">Hoje</string>
+    <string name="period_7days">7 dias</string>
+    <string name="period_30days">30 dias</string>
+    <string name="period_custom">Personalizado</string>
+
+    <string name="custom_from_default">De: --/--/----</string>
+    <string name="custom_to_default">Até: --/--/----</string>
+
+    <string name="toggle_theme">Alternar tema</string>
+    <string name="error_notification_permission">Permissão de notificação negada</string>
+    <string name="channel_name">Eventos do Sensor</string>
+    <string name="channel_description">Fogo / Colisão / Chuva / Movimento</string>
+    <string name="notification_time">Hora: %1$s</string>
+
+    <string name="logo_desc">Logotipo da NexCar</string>
+    <string name="column_action">Ação</string>
+    <string name="car_list_description">Lista de carros do cliente</string>
+
+
+</resources>
